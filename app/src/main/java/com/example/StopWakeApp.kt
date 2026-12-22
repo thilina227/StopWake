@@ -6,7 +6,6 @@ import com.example.data.StopAlarmRepository
 import com.example.data.StopWakeDatabase
 import com.example.geofence.GeofenceManager
 import com.example.geofence.NotificationHelper
-import org.maplibre.android.MapLibre
 
 class StopWakeApp : Application() {
     lateinit var database: StopWakeDatabase
@@ -23,7 +22,6 @@ class StopWakeApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        MapLibre.getInstance(this)
         database = StopWakeDatabase.getInstance(this)
         alarmRepository = StopAlarmRepository(database.stopAlarmDao())
         preferencesRepository = PreferencesRepository(this)

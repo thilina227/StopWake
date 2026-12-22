@@ -26,6 +26,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.example.geofence.GeoUtils
+import org.maplibre.android.MapLibre
 import org.maplibre.android.camera.CameraPosition
 import org.maplibre.android.camera.CameraUpdateFactory
 import org.maplibre.android.geometry.LatLng
@@ -91,6 +92,7 @@ fun OpenMapPicker(
     val styleUrl = if (darkMap) STYLE_OPENFREEMAP_DARK else STYLE_OPENFREEMAP_LIGHT
 
     val mapView = remember {
+        MapLibre.getInstance(context.applicationContext)
         MapView(context).apply { onCreate(null) }
     }
     var mapRef by remember { mutableStateOf<MapLibreMap?>(null) }
