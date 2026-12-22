@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StopWake</string>
+    <string name="notification_channel_tracking_name">Active Trip Tracking</string>
+    <string name="notification_channel_tracking_desc">Shows live distance remaining while monitoring your destination geofence.</string>
+    <string name="notification_channel_alarm_name">Destination Wake Alarm</string>
+    <string name="notification_channel_alarm_desc">Urgent sound and vibration alert when you approach your stop.</string>
+    <string name="notification_channel_approaching_name">Pre-Arrival Heads-Up</string>
+    <string name="notification_channel_approaching_desc">Early gentle alert before reaching your final geofence radius.</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_snooze">Snooze 5 min</string>
+    <string name="action_stop_trip">Stop Trip</string>
+    <string name="action_open_alarm">Open Alarm</string>
+    <string name="cd_map_pin">Destination geofence marker</string>
+    <string name="cd_hero_banner">Night transit journey banner</string>
+</resources>

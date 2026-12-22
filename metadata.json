@@ -1,0 +1,6 @@
+{
+  "name": "StopWake",
+  "description": "Open-source location-based wake-up alarm for road trips, buses, and trains with OpenStreetMap geofencing and custom arrival alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
